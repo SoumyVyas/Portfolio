@@ -1,0 +1,294 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(
+        135deg,
+        #0f0c29,
+        #302b63,
+        #24243e
+    );
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Navbar */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,0.05);
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:90%;
+    margin:auto;
+    height:80px;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:700;
+    color:#00e5ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00e5ff;
+}
+
+/* Hero Section */
+
+.hero{
+   .hero{
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+}
+
+.hero h1{
+    font-size:5rem;
+    margin-bottom:15px;
+    background:linear-gradient(
+        to right,
+        #00e5ff,
+        #ff00ff
+    );
+    
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+    font-size:1.5rem;
+    color:#d1d5db;
+    margin-bottom:35px;
+}
+
+.hero button{
+    padding:15px 40px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(
+        45deg,
+        #00e5ff,
+        #ff00ff
+    );
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.hero button:hover{
+    transform:translateY(-5px);
+    box-shadow:
+    0 0 20px #00e5ff,
+    0 0 40px #ff00ff;
+}
+
+/* Sections */
+
+section{
+    padding:120px 10%;
+}
+
+section h2{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:50px;
+}
+
+/* Glass Cards */
+
+.glass{
+    max-width:900px;
+    margin:auto;
+    
+    background:rgba(255,255,255,0.08);
+    
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,0.1);
+
+    border-radius:25px;
+
+    padding:40px;
+    
+    text-align:center;
+}
+
+/* Skills */
+
+.skill-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.skill{
+    padding:18px 35px;
+
+    background:rgba(255,255,255,0.08);
+
+    border-radius:15px;
+
+    transition:.4s;
+}
+
+.skill:hover{
+    transform:scale(1.1);
+
+    box-shadow:
+    0 0 15px #00e5ff;
+}
+
+/* Projects */
+
+.project{
+    max-width:700px;
+    margin:25px auto;
+
+    background:rgba(255,255,255,0.08);
+
+    padding:30px;
+
+    border-radius:20px;
+
+    transition:.4s;
+}
+
+.project:hover{
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 0 25px rgba(0,229,255,.5);
+}
+
+.project h3{
+    color:#00e5ff;
+    margin-bottom:10px;
+}
+
+/* Contact */
+
+form{
+    max-width:700px;
+    margin:auto;
+
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+input,
+textarea{
+    padding:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,0.08);
+
+    color:white;
+}
+
+textarea{
+    min-height:180px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+.profile{
+    width:180px;
+    height:180px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    margin-bottom:30px;
+
+    border:5px solid #00e5ff;
+
+    box-shadow:
+    0 0 25px #00e5ff,
+    0 0 50px #ff00ff;
+}
+
+#social{
+    text-align:center;
+}
+
+.social-links{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.social-links a{
+    text-decoration:none;
+    color:white;
+
+    background:linear-gradient(
+        45deg,
+        #00e5ff,
+        #ff00ff
+    );
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    font-weight:bold;
+
+    transition:0.4s;
+}
+
+.social-links a:hover{
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 0 20px #00e5ff,
+    0 0 40px #ff00ff;
+}
